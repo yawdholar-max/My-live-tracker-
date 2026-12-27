@@ -1,1 +1,49 @@
-index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Live Tracker</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+h1 { color: #38bdf8; }
+button {
+  padding: 13px 22px;
+  background: #0284c7;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>My Live Tracker</h1>
+<p>Welcome to the activity tracker.</p>
+<p>Click below to register your visit.</p>
+<button onclick="registerVisit()">Register my visit</button>
+<p id="status"></p>
+</div>
+<script>
+function registerVisit() {
+  document.getElementById("status").textContent =
+    "Your visit has been registered on this device.";
+}
+</script>
+</body>
+</html>
+
